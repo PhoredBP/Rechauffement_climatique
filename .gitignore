@@ -1,0 +1,11 @@
+# Données brutes (voir README pour les télécharger)
+data/raw/
+
+# Environnement virtuel
+/rechauffement_climatique/
+
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.log
+.vscode/
